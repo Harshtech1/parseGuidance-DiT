@@ -1,0 +1,14 @@
+# Sparse Guidance Inference Configuration
+# Paper Reference: Table 1 & Figure 6
+experiment_name: "sg_inference_baseline"
+
+sampling:
+  num_steps: 40
+  sampler: "euler"
+  seed: 42
+  resolution: 512
+
+guidance:
+  omega: 1.5           # SG Scale
+  gamma_strong: 0.0    # Retain 100% of tokens in the strong branch
+  gamma_weak: 0.7      # Drop 70% of tokens in the weak branch
